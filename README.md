@@ -70,6 +70,6 @@
 ---
 
 ## 📫 Contact
-- GitHub: https://github.com/your-username
-- Email: your@email.com
+- GitHub: https://github.com/kim-boyun
+- Email: bykim1827@gmail.com
 - (Optional) LinkedIn / Blog
